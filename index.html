@@ -6,6 +6,21 @@
 <title>NGS Library</title>
 <meta name="description" content="ប្រព័ន្ធគ្រប់គ្រងបណ្ណាល័យ វិទ្យាល័យព្រះស៊ីសុវត្ថិ សាលារៀនជំនាន់ថ្មី">
 <meta name="theme-color" content="#f8fafc">
+<script>
+  // NGS-Elibrary: ឱ្យ Google ស្វែងរក «NGS-Elibrary» ឃើញ ហើយបើកទំព័រ ?page=elib ផ្ទាល់
+  (function () {
+    if (new URLSearchParams(location.search).get('page') !== 'elib') return;
+    document.title = 'NGS-Elibrary · បណ្ណាល័យអេឡិចត្រូនិក វិទ្យាល័យព្រះស៊ីសុវត្ថិ សាលារៀនជំនាន់ថ្មី';
+    var d = 'NGS-Elibrary បណ្ណាល័យអេឡិចត្រូនិករបស់វិទ្យាល័យព្រះស៊ីសុវត្ថិ សាលារៀនជំនាន់ថ្មី (NGS)៖ អាន និងទាញយកសៀវភៅ PDF សៀវភៅសិក្សាគោល សៀវភៅគ្រូ និងវិញ្ញាសាប្រឡង ថ្នាក់ទី៧ ដល់ទី១២។';
+    var m = document.querySelector('meta[name="description"]'); if (m) m.setAttribute('content', d);
+    var l = document.createElement('link'); l.rel = 'canonical'; l.href = 'https://buthphanna-glitch.github.io/ngs-library/?page=elib'; document.head.appendChild(l);
+    document.addEventListener('DOMContentLoaded', function () {
+      var h = document.querySelector('.card h1'), p = document.querySelector('.card .sub');
+      if (h) h.textContent = 'NGS-Elibrary';
+      if (p) p.textContent = 'បណ្ណាល័យអេឡិចត្រូនិក · វិទ្យាល័យព្រះស៊ីសុវត្ថិ សាលារៀនជំនាន់ថ្មី';
+    });
+  })();
+</script>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
