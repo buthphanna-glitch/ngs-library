@@ -7,6 +7,13 @@
 <meta name="description" content="ប្រព័ន្ធគ្រប់គ្រងបណ្ណាល័យ វិទ្យាល័យព្រះស៊ីសុវត្ថិ សាលារៀនជំនាន់ថ្មី">
 <meta name="theme-color" content="#f8fafc">
 <script>
+  // ទំព័របុគ្គលិក (មិនមែន E-Library) — កុំឱ្យ Google បង្ហាញក្នុងលទ្ធផលស្វែងរក
+  (function () {
+    if (new URLSearchParams(location.search).get('page') === 'elib') return;
+    var m = document.createElement('meta'); m.name = 'robots'; m.content = 'noindex, nofollow'; document.head.appendChild(m);
+  })();
+</script>
+<script>
   // NGS-Elibrary: ឱ្យ Google ស្វែងរក «NGS-Elibrary» ឃើញ ហើយបើកទំព័រ ?page=elib ផ្ទាល់
   (function () {
     if (new URLSearchParams(location.search).get('page') !== 'elib') return;
